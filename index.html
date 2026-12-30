@@ -4,94 +4,113 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kenzie Ademar Misba — Portofolio</title>
-<meta name="description" content="Portofolio Kenzie Ademar Misba: siswa SMAN 7 Jakarta yang aktif berorganisasi di bidang kepemimpinan dan perencanaan kegiatan.">
+<meta name="description" content="Kenzie Ademar Misba: Student Council 2nd Vice Chairman at SMAN 7 Jakarta. Leading student programs, team coordination & organizational planning.">
 <style>
 :root{
-  --cream:#faf6ef;      /* latar hangat */
-  --paper:#ffffff;      /* kartu */
-  --ink:#2b2620;        /* teks utama, tegas */
-  --mut:#6f675c;        /* teks kedua */
-  --terra:#c05f3c;      /* aksen utama: hangat + percaya diri */
-  --terra-d:#9c4527;    /* hover */
-  --amber:#e3aa5e;      /* aksen ramah */
-  --teal:#1f6f6b;       /* ketegasan, warna kontras */
-  --line:#e9e0d2;       /* garis halus */
+  --cream:#faf6ef;
+  --paper:#ffffff;
+  --ink:#2b2620;
+  --mut:#6f675c;
+  --terra:#c05f3c;
+  --terra-d:#9c4527;
+  --amber:#e3aa5e;
+  --teal:#1f6f6b;
+  --line:#e9e0d2;
   --rad:18px;
+  --pad:clamp(18px,4vw,24px);
+  --sec:clamp(56px,9vw,84px);
+  --fs:clamp(15px,1.1vw + 13px,16.5px);
 }
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--cream);color:var(--ink);font:16px/1.7 Georgia,"Times New Roman",serif}
-.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
-h1,h2,h3,.logo{font-weight:600;letter-spacing:-.3px}
-.eyebrow{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--terra)}
-nav{position:sticky;top:0;z-index:10;background:rgba(250,246,239,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{background:var(--cream);color:var(--ink);font:var(--fs)/1.7 Georgia,"Times New Roman",serif;overflow-x:hidden}
+.wrap{max-width:1000px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{line-height:1.2;letter-spacing:-.3px}
+.eyebrow{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:clamp(11px,2.4vw,12.5px);font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--terra)}
+nav{position:sticky;top:0;z-index:10;background:rgba(250,246,239,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.logo{font-size:19px}
+.logo{font-size:clamp(17px,3.5vw,19px);font-weight:600}
 .logo span{color:var(--terra)}
-.menu{display:flex;gap:26px;list-style:none}
-.menu a{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--mut);text-decoration:none;font-size:14px;font-weight:500}
-.menu a:hover{color:var(--terra)}
-.burger{display:none;background:none;border:0;color:var(--ink);font-size:22px;cursor:pointer}
-header{padding:88px 0 76px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.tag{display:inline-block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);border:1.5px solid var(--teal);padding:4px 14px;border-radius:99px;margin-bottom:20px}
-h1{font-size:clamp(36px,5.4vw,56px);line-height:1.1}
+.menu{display:flex;gap:clamp(14px,2.6vw,26px);list-style:none}
+.menu a{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--mut);text-decoration:none;font-size:13.5px;font-weight:500;padding:4px 2px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.menu a:hover,.menu a.act{color:var(--terra);border-color:var(--terra)}
+.burger{display:none;background:none;border:0;color:var(--ink);font-size:24px;cursor:pointer;padding:8px}
+header{padding:clamp(56px,9vw,96px) 0 clamp(48px,8vw,80px);display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,60px);align-items:center}
+.tag{display:inline-block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:clamp(11px,2.4vw,12.5px);font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);border:1.5px solid var(--teal);padding:5px 14px;border-radius:99px;margin-bottom:18px}
+h1{font-size:clamp(34px,7vw,58px)}
 h1 em{font-style:italic;color:var(--terra)}
-.sub{margin:18px 0 24px;color:var(--mut);font-size:17.5px;max-width:54ch}
+.sub{margin:16px 0 22px;color:var(--mut);font-size:clamp(15.5px,2.6vw,17.5px);max-width:54ch}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:500;color:var(--ink);background:var(--paper);border:1px solid var(--line);padding:5px 14px;border-radius:99px}
-.btn{display:inline-block;background:var(--terra);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14.5px;font-weight:600;padding:12px 26px;border-radius:12px;text-decoration:none;margin-top:30px;transition:background .2s}
-.btn:hover{background:var(--terra-d)}
-.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-left:10px}
+.chip{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:500;background:var(--paper);border:1px solid var(--line);padding:5px 14px;border-radius:99px}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;background:var(--terra);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14.5px;font-weight:600;padding:12px 26px;border-radius:12px;text-decoration:none;margin-top:26px;transition:background .2s,transform .15s;min-height:44px}
+.btn:hover{background:var(--terra-d);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);margin-top:26px}
 .btn.ghost:hover{border-color:var(--terra);color:var(--terra);background:transparent}
-.polaroid{position:relative;justify-self:center;transform:rotate(2deg);transition:transform .3s}
-.polaroid:hover{transform:rotate(0)}
+.polaroid{position:relative;justify-self:center;transform:rotate(2deg);transition:transform .35s}
+.polaroid:hover{transform:rotate(0) scale(1.02)}
 .polaroid img{width:min(330px,78vw);aspect-ratio:4/5;object-fit:cover;border-radius:var(--rad);border:6px solid var(--paper);box-shadow:0 18px 44px rgba(43,38,32,.16);background:var(--paper)}
 .polaroid::before{content:"";position:absolute;left:-26px;top:-26px;width:130px;height:130px;background:var(--amber);border-radius:50%;opacity:.35;z-index:-1}
 .polaroid::after{content:"";position:absolute;right:-20px;bottom:-20px;width:90px;height:90px;background:var(--teal);opacity:.18;border-radius:50%;z-index:-1}
-section{padding:76px 0;border-top:1px solid var(--line)}
+section{padding:var(--sec) 0;border-top:1px solid var(--line)}
 section:nth-of-type(even){background:var(--paper)}
-h2{font-size:clamp(26px,3.4vw,34px);margin-bottom:6px}
-.lead{color:var(--mut);margin-bottom:36px;max-width:66ch;font-size:16.5px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad);padding:26px;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
+h2{font-size:clamp(25px,5vw,34px);margin-bottom:6px}
+.lead{color:var(--mut);margin-bottom:clamp(26px,5vw,36px);max-width:66ch;font-size:clamp(15px,2.6vw,16.5px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(14px,3vw,18px)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad);padding:clamp(20px,4vw,26px);position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s}
 section:nth-of-type(even) .card{background:var(--cream)}
 .card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--terra)}
 .card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(43,38,32,.10)}
 .card .per{display:inline-block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:11.5px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
-.card h3{font-size:18px;margin-bottom:6px}
-.card p{font-size:14.5px;color:var(--mut)}
-.card.tl::before{background:var(--amber)}
+.card h3{font-size:clamp(16.5px,3vw,18px);margin-bottom:6px}
+.card p{font-size:clamp(14px,2.6vw,14.5px);color:var(--mut)}
 .timeline{list-style:none;border-left:2px solid var(--line);margin-left:10px}
-.timeline li{position:relative;padding:0 0 30px 30px}
+.timeline li{position:relative;padding:0 0 clamp(22px,4.5vw,30px) clamp(22px,4.5vw,30px)}
 .timeline li:last-child{padding-bottom:0}
 .timeline li::before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--terra);border:3px solid var(--cream)}
 section:nth-of-type(even) .timeline li::before{border-color:var(--paper)}
 .timeline .t{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12.5px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--terra)}
-.timeline h3{font-size:17.5px;margin:3px 0 4px}
-.timeline p{font-size:15px;color:var(--mut);max-width:66ch}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.skill{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad);padding:24px}
+.timeline .loc{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12px;color:var(--mut);text-transform:none;letter-spacing:0}
+.timeline h3{font-size:clamp(16.5px,3vw,17.5px);margin:3px 0 4px}
+.timeline p{font-size:clamp(14px,2.6vw,15px);color:var(--mut);max-width:66ch}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:clamp(14px,3vw,18px)}
+.skill{background:var(--paper);border:1px solid var(--line);border-radius:var(--rad);padding:clamp(20px,4vw,24px)}
 section:nth-of-type(even) .skill{background:var(--cream)}
 .skill .n{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:700;color:var(--amber)}
-.skill h3{font-size:17px;margin:6px 0}
-.skill p{font-size:14.5px;color:var(--mut)}
-.award{display:flex;gap:18px;align-items:center;background:linear-gradient(120deg,#fdf1e3,#faf6ef);border:1px solid var(--line);border-radius:var(--rad);padding:24px 28px;margin-top:26px}
-.award .medal{font-size:34px;line-height:1}
-.award h3{font-size:17px}
-.award p{font-size:14.5px;color:var(--mut)}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.skill h3{font-size:clamp(16px,3vw,17px);margin:6px 0}
+.skill p{font-size:clamp(14px,2.6vw,14.5px);color:var(--mut)}
+.award{display:flex;gap:18px;align-items:center;background:linear-gradient(120deg,#fdf1e3,var(--cream));border:1px solid var(--line);border-radius:var(--rad);padding:clamp(20px,4vw,24px) clamp(22px,4.5vw,28px);margin-top:clamp(20px,4vw,26px)}
+.award .medal{font-size:clamp(28px,6vw,34px);line-height:1;flex:none}
+.award h3{font-size:clamp(16px,3vw,17px)}
+.award p{font-size:clamp(14px,2.6vw,14.5px);color:var(--mut)}
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(14px,3vw,18px)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:clamp(10px,2.5vw,14px)}
 .slot{aspect-ratio:1;border-radius:var(--rad);overflow:hidden;background:var(--paper);border:1px solid var(--line)}
 .slot img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
 .slot:hover img{transform:scale(1.06)}
 footer{border-top:1px solid var(--line);padding:44px 0;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 a{color:var(--terra)}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s,transform .55s}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease}
 .reveal.on{opacity:1;transform:none}
-@media(max-width:840px){header{grid-template-columns:1fr;padding:60px 0 48px;text-align:center}.polaroid{order:-1;transform:rotate(0)}.chips{justify-content:center}.menu{position:fixed;inset:62px 0 auto 0;background:var(--paper);flex-direction:column;gap:0;padding:8px 0;display:none;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(43,38,32,.12)}.menu.open{display:flex}.menu a{display:block;padding:13px 24px}.burger{display:block}.btn.ghost{margin-left:0;margin-top:10px}}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--terra),var(--amber));z-index:50}
+@media(max-width:840px){
+  header{grid-template-columns:1fr;padding:56px 0 44px;text-align:center}
+  .polaroid{order:-1;transform:rotate(0)}
+  .chips,.btnrow{justify-content:center}
+  .menu{position:fixed;inset:62px 0 auto 0;background:var(--paper);flex-direction:column;gap:0;padding:8px 0;display:none;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(43,38,32,.12)}
+  .menu.open{display:flex}
+  .menu a{display:block;padding:13px 24px;border-bottom:none;border-left:3px solid transparent}
+  .menu a:hover,.menu a.act{border-left-color:var(--terra)}
+  .burger{display:block}
+  .btn{margin-top:26px}
+}
+@media(max-width:400px){.grid,.skills,.edu{grid-template-columns:1fr}.award{flex-direction:column;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
+<div id="bar" aria-hidden="true"></div>
 <nav><div class="wrap">
 <div class="logo">Kenzie<span>.</span></div>
 <button class="burger" aria-label="Menu" aria-expanded="false" onclick="var m=document.getElementById('menu');m.classList.toggle('open');this.setAttribute('aria-expanded',m.classList.contains('open'))">&#9776;</button>
@@ -100,6 +119,7 @@ a{color:var(--terra)}
 <li><a href="#peran">Peran</a></li>
 <li><a href="#perjalanan">Perjalanan</a></li>
 <li><a href="#keahlian">Keahlian</a></li>
+<li><a href="#pendidikan">Pendidikan</a></li>
 <li><a href="#galeri">Galeri</a></li>
 <li><a href="#kontak">Kontak</a></li>
 </ul>
@@ -108,53 +128,63 @@ a{color:var(--terra)}
 <div>
 <span class="tag">Kepemimpinan &middot; Perencanaan Kegiatan</span>
 <h1>Kenzie <em>Ademar Misba</em></h1>
-<p class="sub">Siswa SMAN 7 Jakarta yang aktif berorganisasi, terutama di bidang kepemimpinan dan perencanaan kegiatan — dari tingkat sekolah hingga forum pelajar Jakarta dan DKI Jakarta.</p>
+<p class="sub">Student Council 2nd Vice Chairman at SMAN 7 Jakarta &mdash; leading student programs, team coordination &amp; organizational planning.</p>
 <div class="chips"><span class="chip">OSIS SMAN 7</span><span class="chip">FOD Jakarta Pusat</span><span class="chip">KOPPETA DK Jakarta</span></div>
-<a class="btn" href="#peran">Lihat Peran</a><a class="btn ghost" href="#kontak">Kontak</a>
+<div class="btnrow"><a class="btn" href="#peran">Lihat Peran</a><a class="btn ghost" href="#kontak">Kontak</a></div>
 </div>
 <div class="polaroid"><img src="assets/foto-profil.webp" alt="Foto profil Kenzie Ademar Misba" onerror="this.outerHTML='<div class=&quot;slot&quot;>Foto profil</div>'"></div>
 </header>
 
 <section id="tentang"><div class="wrap">
 <span class="eyebrow reveal">Tentang</span>
-<h2 class="reveal">Kenzie Ademar Misba</h2>
-<p class="lead reveal">Siswa SMAN 7 Jakarta yang aktif berorganisasi, terutama di bidang <strong>kepemimpinan</strong> dan <strong>perencanaan kegiatan</strong>. Jejaknya dimulai dari OSIS dan PMR sejak MTsN 9 Jakarta, lalu berlanjut ke forum pelajar tingkat kota hingga provinsi.</p>
+<h2 class="reveal">Student leadership with a consistent record</h2>
+<p class="lead reveal">Siswa SMA dengan rekam jejak konsisten di kepemimpinan dan pengembangan organisasi. Setelah menjabat Wakil Ketua 1 OSIS SMAN 7 Jakarta (Okt 2025 &ndash; Nov 2026), kini memimpin sebagai Wakil Ketua 2 &mdash; membantu memimpin program, mengoordinasikan tim, dan memastikan kegiatan sekolah berjalan baik. Di luar sekolah, memimpin Divisi Perencanaan di Forum OSIS Jakarta Pusat untuk merancang program yang terstruktur dan berdampak.</p>
 <div class="grid">
-<div class="card reveal"><span class="per">Sekolah</span><h3>SMAN 7 Jakarta</h3><p>Sekolah asal; pusat kegiatan kepemimpinan dan perencanaan.</p></div>
-<div class="card reveal"><span class="per">Basis</span><h3>Jakarta &amp; DKI Jakarta</h3><p>Berorganisasi dari tingkat sekolah, forum wilayah Jakpus, hingga forum se-DKI.</p></div>
+<div class="card reveal"><span class="per">Sekolah</span><h3>SMAN 7 Jakarta</h3><p>Memimpin program kesiswaan, koordinasi tim, dan perencanaan organisasi.</p></div>
+<div class="card reveal"><span class="per">Basis</span><h3>Jakarta &amp; DKI Jakarta</h3><p>Aktif dari tingkat sekolah, forum wilayah Jakarta Pusat, hingga forum se-DKI.</p></div>
 <div class="card reveal"><span class="per">Sorotan</span><h3>Pembicara JKTALK</h3><p>Tampil di sesi live @anaksma.jakarta (Juni 2026) membahas Jalur Domisili.</p></div>
 </div>
 </div></section>
 <section id="peran"><div class="wrap">
 <span class="eyebrow reveal">Peran Sekarang</span>
 <h2 class="reveal">Posisi yang Dijalani</h2>
-<p class="lead reveal">Tiga organisasi aktif yang dijalaninya, masing-masing dengan fokus berbeda.</p>
+<p class="lead reveal">Empat peran aktif, masing-masing dengan fokus berbeda &mdash; dari sekolah hingga forum pelajar DKI Jakarta.</p>
 <div class="grid">
-<div class="card reveal"><span class="per">OSIS SMAN 7 Jakarta</span><h3>Wakil Ketua 2</h3><p>Memimpin koordinasi program kerja kesiswaan di tingkat sekolah.</p></div>
-<div class="card reveal"><span class="per">Forum OSIS Jakarta Pusat</span><h3>Kepala Divisi Perencanaan</h3><p>Merancang dan menyusun rencana program bersama OSIS se-Jakarta Pusat.</p></div>
-<div class="card reveal"><span class="per">KOPPETA DK Jakarta</span><h3>Kepala Divisi KLIV</h3><p>Bertanggung jawab atas divisi KLIV dalam forum pelajar tingkat DKI Jakarta.</p></div>
+<div class="card reveal"><span class="per">OSIS SMAN 7 Jakarta</span><h3>Wakil Ketua 2</h3><p>Nov 2026 &ndash; sekarang &middot; Jakarta. Membantu ketua memimpin program organisasi, mengoordinasikan tim, dan memastikan kegiatan sekolah berjalan.</p></div>
+<div class="card reveal"><span class="per">Forum OSIS Jakarta Pusat</span><h3>Kepala Divisi Perencanaan</h3><p>Jun 2026 &ndash; sekarang &middot; Jakarta Pusat. Memimpin perencanaan, pengorganisasian, dan pelaksanaan setiap program forum &mdash; terstruktur, menarik, dan berdampak.</p></div>
+<div class="card reveal"><span class="per">KOPPETA DK Jakarta</span><h3>Kepala Divisi KLIV</h3><p>Nov 2026 &ndash; sekarang &middot; Jakarta. Bertanggung jawab atas Divisi KLIV dalam forum pelajar tingkat DKI Jakarta.</p></div>
+<div class="card reveal"><span class="per">PMR Wira SMAN 7</span><h3>Wakil Ketua 2</h3><p>Sep 2025 &ndash; Agu 2026. Mengelola koordinasi tim, kegiatan latihan, dan program kesehatan sekolah.</p></div>
 </div>
 </div></section>
 <section id="perjalanan"><div class="wrap">
 <span class="eyebrow reveal">Perjalanan</span>
-<h2 class="reveal">Sebelumnya</h2>
-<p class="lead reveal">Bekal yang membentuk cara kerjanya hari ini.</p>
+<h2 class="reveal">Jejak Panjang Sejak MTs</h2>
+<p class="lead reveal">Fondasi kepemimpinan yang dibangun sejak MTsN 9 Jakarta.</p>
 <ul class="timeline">
-<li class="reveal"><span class="t">SMAN 7 Jakarta</span><h3>Wakil Ketua OSIS</h3><p>Pengalaman memimpin organisasi kesiswaan dalam skala penuh di sekolah.</p></li>
-<li class="reveal"><span class="t">SMAN 7 Jakarta</span><h3>Wakil Ketua 2 PMR Wira</h3><p>Koordinasi gerakan kepalangan muda dan kesiapsiagaan di lingkungan sekolah.</p></li>
-<li class="reveal"><span class="t">MTsN 9 Jakarta</span><h3>OSIS (kaderisasi) &amp; PMR (pendidikan dan latihan)</h3><p>Fondasi awal: latihan kepemimpinan dan pendidikan serta latihan kepalangan.</p></li>
+<li class="reveal"><span class="t">Okt 2025 &ndash; Nov 2026</span><h3>Wakil Ketua 1 &mdash; OSIS SMAN 7 Jakarta <span class="loc">Jakarta, Indonesia</span></h3><p>Membantu ketua memimpin program organisasi kesiswaan, mengoordinasikan tim, dan memastikan pelaksanaan kegiatan sekolah.</p></li>
+<li class="reveal"><span class="t">Jan 2024 &ndash; Jul 2025</span><h3>Divisi Kaderisasi &mdash; OSIS MTsN 9 Jakarta</h3><p>Menangani pengembangan anggota dan pelatihan internal organisasi.</p></li>
+<li class="reveal"><span class="t">Mei 2023 &ndash; Okt 2025</span><h3>Divisi Pendidikan dan Latihan &mdash; PMR MTsN 9 Jakarta</h3><p>Menyelenggarakan sesi pelatihan dan mendukung program pengembangan keterampilan.</p></li>
 </ul>
 </div></section>
 <section id="keahlian"><div class="wrap">
 <span class="eyebrow reveal">Keahlian &amp; Prestasi</span>
 <h2 class="reveal">Yang Dibawa ke Setiap Tim</h2>
-<p class="lead reveal">Tiga kemampuan inti yang terasah lewat organisasi.</p>
+<p class="lead reveal">Tim management, organizational planning, dan time management &mdash; menyeimbangkan akademik, organisasi, dan pengembangan diri.</p>
 <div class="skills">
 <div class="skill reveal"><span class="n">01</span><h3>Manajemen Tim</h3><p>Menyusun struktur, pembagian tugas, dan komunikasi antaranggota.</p></div>
-<div class="skill reveal"><span class="n">02</span><h3>Perencanaan Organisasi</h3><p>Menyusun program, anggaran kegiatan, dan alur kerja yang terukur.</p></div>
-<div class="skill reveal"><span class="n">03</span><h3>Manajemen Waktu</h3><p>Menyeimbangkan tiga organisasi aktif dengan jadwal sekolah.</p></div>
+<div class="skill reveal"><span class="n">02</span><h3>Perencanaan Organisasi</h3><p>Menyusun program, alur kegiatan, dan target yang terukur.</p></div>
+<div class="skill reveal"><span class="n">03</span><h3>Manajemen Waktu</h3><p>Menyeimbangkan empat peran aktif dengan jadwal sekolah.</p></div>
 </div>
 <div class="award reveal"><div class="medal">&#127942;</div><div><h3>Juara 1 &mdash; PP Wira Selaras Cup (2025)</h3><p>Prestasi tingkat antar-wira pada kompetisi kepalangan.</p></div></div>
+</div></section>
+<section id="pendidikan"><div class="wrap">
+<span class="eyebrow reveal">Pendidikan</span>
+<h2 class="reveal">Latar Belakang Pendidikan</h2>
+<p class="lead reveal">Formal dan latihan organisasi yang membentuk cara bekerja.</p>
+<div class="edu">
+<div class="card reveal"><span class="per">Jun 2025 &ndash; Des 2028</span><h3>SMAN 7 Jakarta</h3><p>SMA &mdash; fokus kepemimpinan dan organisasi kesiswaan.</p></div>
+<div class="card reveal"><span class="per">2023 &ndash; 2025</span><h3>MTsN 9 Jakarta</h3><p>MTs &mdash; aktif di OSIS (kaderisasi) dan PMR (pendidikan dan latihan).</p></div>
+</div>
 </div></section>
 <section id="galeri"><div class="wrap">
 <span class="eyebrow reveal">Galeri</span>
@@ -165,7 +195,7 @@ a{color:var(--terra)}
 <section id="kontak"><div class="wrap">
 <span class="eyebrow reveal">Kontak</span>
 <h2 class="reveal">Terbuka untuk Diskusi &amp; Kolaborasi</h2>
-<p class="lead reveal">Ingin berkolaborasi, bertanya soal organisasi pelajar, atau sekadar menyapa?</p>
+<p class="lead reveal">Selalu terbuka terhubung dengan orang-orang yang peduli pada kepemimpinan pelajar dan dampak bagi komunitas.</p>
 <div class="grid">
 <div class="card reveal"><span class="per">Instagram</span><h3>@kenzie</h3><p>Profil &amp; update kegiatan.</p></div>
 <div class="card reveal"><span class="per">Email</span><h3>hello@kenzie.id</h3><p>Untuk kerja sama dan diskusi.</p></div>
@@ -177,8 +207,15 @@ a{color:var(--terra)}
 <div><a href="#tentang">Tentang</a> &middot; <a href="#peran">Peran</a> &middot; <a href="#keahlian">Keahlian</a> &middot; <a href="#galeri">Galeri</a></div>
 </div></footer>
 <script>
+const mq=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("on");io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+document.querySelectorAll(".reveal").forEach((el,i)=>{el.style.transitionDelay=(mq?0:(i%4)*70)+"ms";io.observe(el)});
+const bar=document.getElementById("bar");
+addEventListener("scroll",()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+const links=[...document.querySelectorAll(".menu a")];
+const secs=links.map(a=>document.querySelector(a.hash)).filter(Boolean);
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle("act",a.hash==="#"+e.target.id))}}),{rootMargin:"-40% 0px -55% 0px"});
+secs.forEach(s=>so.observe(s));
 </script>
 <script src="galeri.js"></script>
 </body>
