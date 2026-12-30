@@ -42,6 +42,8 @@ h1 em{font-style:italic;color:var(--terra)}
 .sub{margin:16px 0 22px;color:var(--mut);font-size:clamp(15.5px,2.6vw,17.5px);max-width:54ch}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:500;background:var(--paper);border:1px solid var(--line);padding:5px 14px;border-radius:99px}
+.polwrap{text-align:center}
+.slogan{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-style:italic;font-size:clamp(14px,2.6vw,16px);color:var(--amber);margin-top:16px;letter-spacing:.4px}
 .btnrow{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-block;background:var(--terra);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14.5px;font-weight:600;padding:12px 26px;border-radius:12px;text-decoration:none;margin-top:26px;transition:background .2s,transform .15s;min-height:44px}
 .btn:hover{background:var(--terra-d);transform:translateY(-2px)}
@@ -88,6 +90,9 @@ h2{font-size:clamp(25px,5vw,34px);margin-bottom:6px}
 footer{border-top:1px solid var(--line);padding:44px 0;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 a{color:var(--terra)}
+.igbtn{display:inline-block;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:13px;font-weight:600;color:var(--teal);border:1.5px solid var(--teal);padding:7px 16px;border-radius:99px;text-decoration:none;margin-top:14px;min-height:36px;transition:background .2s,color .2s}
+.igbtn:hover{background:var(--teal);color:var(--cream)}
+.card .igbtn{position:relative}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .55s ease}
 .reveal.on{opacity:1;transform:none}
 #bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--terra),var(--amber));z-index:50}
@@ -129,7 +134,8 @@ a{color:var(--terra)}
 <div class="chips"><span class="chip">OSIS SMAN 7</span><span class="chip">FOD Jakarta Pusat</span><span class="chip">KOPPETA DK Jakarta</span></div>
 <div class="btnrow"><a class="btn" href="#peran">Lihat Peran</a><a class="btn ghost" href="#kontak">Kontak</a></div>
 </div>
-<div class="polaroid"><img src="assets/foto-profil.webp" alt="Foto profil Kenzie Ademar Misba" onerror="this.outerHTML='<div class=&quot;slot&quot;>Foto profil</div>'"></div>
+<div class="polwrap"><div class="polaroid"><img src="assets/foto-profil.webp" alt="Foto profil Kenzie Ademar Misba" onerror="this.outerHTML='<div class=&quot;slot&quot;>Foto profil</div>'"></div>
+<div class="slogan reveal">"Tumbuh bareng, berdampak buat sekitar."</div></div>
 </header>
 
 <section id="tentang"><div class="wrap">
@@ -145,11 +151,11 @@ a{color:var(--terra)}
 <section id="peran"><div class="wrap">
 <span class="eyebrow reveal">Peran Sekarang</span>
 <h2 class="reveal">Posisi yang Dijalani</h2>
-<p class="lead reveal">Empat peran aktif, masing-masing dengan fokus berbeda &mdash; dari sekolah hingga forum pelajar DKI Jakarta.</p>
+<p class="lead reveal">Empat peran aktif, masing-masing dengan fokus berbeda &mdash; dari sekolah hingga forum pelajar DKI Jakarta. Klik tombol untuk follow akun resminya.</p>
 <div class="grid">
-<div class="card reveal"><span class="per">OSIS SMAN 7 Jakarta</span><h3>Wakil Ketua 2</h3><p>Nov 2026 &ndash; sekarang &middot; Jakarta. Membantu ketua memimpin program organisasi, mengoordinasikan tim, dan memastikan kegiatan sekolah berjalan.</p></div>
-<div class="card reveal"><span class="per">Forum OSIS Jakarta Pusat</span><h3>Kepala Divisi Perencanaan</h3><p>Jun 2026 &ndash; sekarang &middot; Jakarta Pusat. Memimpin perencanaan, pengorganisasian, dan pelaksanaan setiap program forum &mdash; terstruktur, menarik, dan berdampak.</p></div>
-<div class="card reveal"><span class="per">KOPPETA DK Jakarta</span><h3>Kepala Divisi KLIV</h3><p>Nov 2026 &ndash; sekarang &middot; Jakarta. Bertanggung jawab atas Divisi KLIV dalam forum pelajar tingkat DKI Jakarta.</p></div>
+<div class="card reveal"><span class="per">OSIS SMAN 7 Jakarta</span><h3>Wakil Ketua 2</h3><p>Nov 2026 &ndash; sekarang &middot; Jakarta. Membantu ketua memimpin program organisasi, mengoordinasikan tim, dan memastikan kegiatan sekolah berjalan.</p><a class="igbtn" href="https://instagram.com/osismpk7jkt" target="_blank" rel="noopener">@osismpk7jkt</a></div>
+<div class="card reveal"><span class="per">Forum OSIS Jakarta Pusat</span><h3>Kepala Divisi Perencanaan</h3><p>Jun 2026 &ndash; sekarang &middot; Jakarta Pusat. Memimpin perencanaan, pengorganisasian, dan pelaksanaan setiap program forum &mdash; terstruktur, menarik, dan berdampak.</p><a class="igbtn" href="https://instagram.com/fodjakpus" target="_blank" rel="noopener">@fodjakpus</a></div>
+<div class="card reveal"><span class="per">KOPPETA DK Jakarta</span><h3>Kepala Divisi KLIV</h3><p>Nov 2026 &ndash; sekarang &middot; Jakarta. Bertanggung jawab atas Divisi KLIV dalam forum pelajar tingkat DKI Jakarta.</p><a class="igbtn" href="https://instagram.com/koppetadkjakarta" target="_blank" rel="noopener">@koppetadkjakarta</a></div>
 <div class="card reveal"><span class="per">PMR Wira SMAN 7</span><h3>Wakil Ketua 2</h3><p>Sep 2025 &ndash; Agu 2026. Mengelola koordinasi tim, kegiatan latihan, dan program kesehatan sekolah.</p></div>
 </div>
 </div></section>
@@ -198,8 +204,8 @@ a{color:var(--terra)}
 <h2 class="reveal">Terbuka untuk Diskusi &amp; Kolaborasi</h2>
 <p class="lead reveal">Selalu terbuka terhubung dengan orang-orang yang peduli pada kepemimpinan pelajar dan dampak bagi komunitas.</p>
 <div class="grid">
-<div class="card reveal"><span class="per">Instagram</span><h3>@kenzie</h3><p>Profil &amp; update kegiatan.</p></div>
-<div class="card reveal"><span class="per">Email</span><h3>hello@kenzie.id</h3><p>Untuk kerja sama dan diskusi.</p></div>
+<div class="card reveal"><span class="per">Instagram</span><h3><a href="https://instagram.com/ejikenjiee" target="_blank" rel="noopener">@ejikenjiee</a></h3><p>Profil &amp; update kegiatan.</p><a class="igbtn" href="https://instagram.com/ejikenjiee" target="_blank" rel="noopener">Buka Instagram</a></div>
+<div class="card reveal"><span class="per">Email</span><h3><a href="mailto:kenzieademarmisbah@gmail.com">kenzieademarmisbah@gmail.com</a></h3><p>Untuk kerja sama dan diskusi.</p><a class="igbtn" href="mailto:kenzieademarmisbah@gmail.com">Kirim Email</a></div>
 <div class="card reveal"><span class="per">Lokasi</span><h3>Jakarta, Indonesia</h3><p>Basis kegiatan: Jakarta Pusat &amp; DKI Jakarta.</p></div>
 </div>
 </div></section>
