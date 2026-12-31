@@ -23,15 +23,15 @@ main{max-width:1000px;margin:0 auto;padding:0 24px 48px}
 .hero h1{font-size:clamp(28px,5vw,42px);margin-bottom:8px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
 .hero h1 em{font-style:italic;color:var(--terra)}
 .hero p{color:#d8d0c2;font-size:17px;max-width:60ch;margin:0 auto;text-shadow:0 1px 8px rgba(0,0,0,.6)}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;margin-bottom:48px;border-radius:var(--rad);overflow:hidden;border:1px solid var(--line);background:var(--paper)}
-.split .photo{position:relative;min-height:340px;background-size:cover;background-position:center}
-.split .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(33,29,22,.15),rgba(33,29,22,.55))}
-.split .text{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.split{position:relative;margin-bottom:48px;min-height:380px;display:flex;align-items:center;border-radius:var(--rad);overflow:hidden;background:var(--paper)}
+.split .bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.split .overlay{position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 0%,rgba(33,29,22,.92) 38%,rgba(33,29,22,.45) 62%,rgba(33,29,22,.12) 100%)}
+.split.flip .overlay{background:linear-gradient(270deg,var(--paper) 0%,rgba(33,29,22,.92) 38%,rgba(33,29,22,.45) 62%,rgba(33,29,22,.12) 100%)}
+.split .text{position:relative;z-index:1;padding:40px 44px;max-width:52%}
+.split.flip .text{margin-left:auto}
 .split .text h2{font-size:24px;color:var(--ink);margin-bottom:12px}
 .split .text p{font-size:15.5px;color:var(--mut);margin-bottom:12px}
-.split.flip .photo{order:2}
-.split.flip .text{order:1}
-@media(max-width:720px){.split{grid-template-columns:1fr}.split .photo{min-height:260px;order:-1!important}.split.flip .photo{order:-1!important}}
+@media(max-width:720px){.split{min-height:0}.split .bg{opacity:.22}.split .overlay{background:linear-gradient(180deg,rgba(33,29,22,.88),rgba(33,29,22,.96))}.split .text{max-width:100%;padding:32px 24px}.split.flip .text{margin-left:0}}
 .timeline{list-style:none;border-left:2px solid var(--line);margin-left:10px}
 .timeline li{position:relative;padding:0 0 24px 28px}
 .timeline li:last-child{padding-bottom:0}
@@ -59,11 +59,20 @@ footer a{color:var(--terra)}
 </div>
 </div>
 <div class="split">
-<div class="photo" style="background-image:url('assets/fod/divisi-perencanaan.webp')" role="img" aria-label="Divisi Perencanaan FOD Jakarta Pusat"></div>
+<div class="bg" style="background-image:url('assets/fod/divisi-perencanaan.webp')"></div>
+<div class="overlay"></div>
 <div class="text">
 <h2>Divisi Perencanaan</h2>
 <p>Sebagai Kepala Divisi Perencanaan FOD Jakarta Pusat (Jun 2026 &ndash; sekarang), setiap program bukan sekadar acara &mdash; tapi janji pada pelajar Jakarta Pusat. Merancang dengan tertib, mengeksekusi dengan hati, dan memastikan dampaknya bisa dirasakan.</p>
 <p>Forum ini adalah rumah bagi OSIS se-Jakarta Pusat &mdash; tempat berbagi, belajar, dan bergerak bersama.</p>
+</div>
+</div>
+<div class="split flip">
+<div class="bg" style="background-image:url('assets/fod/foto-bersama.webp')"></div>
+<div class="overlay"></div>
+<div class="text">
+<h2>Foto Bersama</h2>
+<p>Setiap forum bukan soal satu orang &mdash; tapi tentang keluarga besar yang saling menguatkan. Bersama FOD Jakarta Pusat, merajut rencana dan menata pelaksanaan menjadi gerakan yang bermakna.</p>
 </div>
 </div>
 <h2 class="sec">Jejak di FOD</h2>
