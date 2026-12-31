@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>OSIS SMAN 7 Jakarta — Kenzie Ademar Misba</title>
 <style>
-:root{--cream:#1e1b2e;--paper:#2a2440;--ink:#fdf6ec;--mut:#a89bc2;--terra:#ff6b9d;--amber:#feca57;--teal:#48dbfb;--line:#3d3558;--rad:18px}
+:root{--cream:#221a3f;--paper:#2e2455;--ink:#fdf4ff;--mut:#b3a4d9;--terra:#ff5fd7;--amber:#ffd43b;--teal:#4de8ff;--line:#4a3a7d;--rad:18px}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:var(--cream);color:var(--ink);font:16px/1.7 Georgia,"Times New Roman",serif;min-height:100vh}
-nav{background:rgba(30,27,46,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+body{background:var(--cream);color:var(--ink);font:16px/1.7 Verdana,Tahoma,sans-serif;min-height:100vh}
+nav{background:rgba(34,26,63,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 nav .wrap{max-width:1000px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:62px}
 .logo{font-size:19px;font-weight:600}
 .logo span{color:var(--terra)}
-.back{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--mut);text-decoration:none;font-size:14px}
+.back{font-family:Verdana,Tahoma,sans-serif;color:var(--mut);text-decoration:none;font-size:14px}
 .back:hover{color:var(--terra)}
 main{max-width:1000px;margin:0 auto;padding:0 24px 48px}
 /* ===== Entrance (sekali saat halaman dibuka) ===== */
@@ -20,9 +20,9 @@ main{max-width:1000px;margin:0 auto;padding:0 24px 48px}
 @keyframes titleIn{from{opacity:0;transform:translateY(26px);filter:blur(8px)}to{opacity:1;transform:none;filter:blur(0)}}
 @keyframes pageIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .hero{padding:64px 0 40px;text-align:center;animation:pageIn .5s backwards}
-.hero .pfp{width:96px;height:96px;border-radius:50%;border:3px solid var(--paper);box-shadow:0 8px 24px rgba(0,0,0,.5);margin-bottom:16px;object-fit:cover;animation:pfpIn .8s .15s cubic-bezier(.34,1.56,.64,1) backwards}
+.hero .pfp{width:96px;height:96px;border-radius:50%;border:4px solid #fff;box-shadow:0 8px 24px rgba(0,0,0,.5),0 0 24px rgba(255,95,215,.35);margin-bottom:16px;object-fit:cover;animation:pfpIn .8s .15s cubic-bezier(.34,1.56,.64,1) backwards}
 .hero h1{font-size:clamp(28px,5vw,42px);margin-bottom:8px;animation:titleIn .7s .35s backwards}
-.hero h1 em{font-style:italic;color:var(--terra)}
+.hero h1 em{font-style:italic;color:var(--terra);text-shadow:0 0 18px rgba(255,95,215,.5)}
 .hero p{color:var(--mut);font-size:17px;max-width:60ch;margin:0 auto;animation:titleIn .7s .55s backwards}
 /* ===== Scroll (loop naik-turun, variasian) ===== */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-bottom:48px;opacity:0;transition:opacity .65s cubic-bezier(.2,.7,.3,1),transform .65s cubic-bezier(.2,.7,.3,1)}
@@ -48,12 +48,12 @@ h2.sec.in{clip-path:inset(0 0 0 0)}
 .timeline li{position:relative;padding:0 0 24px 28px;opacity:0;transform:translateX(-18px);transition:opacity .55s,transform .55s}
 .timeline li.in{opacity:1;transform:none}
 .timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--terra);border:3px solid var(--cream)}
-.timeline .t{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--terra)}
+.timeline .t{font-family:Verdana,Tahoma,sans-serif;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--terra)}
 .timeline h3{font-size:17px;margin:2px 0}
 .timeline p{font-size:14.5px;color:var(--mut)}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:14px;text-align:center}
 footer a{color:var(--terra)}
-.lb{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(30,27,46,.93);opacity:0;pointer-events:none;transition:opacity .25s}
+.lb{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(34,26,63,.93);opacity:0;pointer-events:none;transition:opacity .25s}
 .lb.on{opacity:1;pointer-events:auto}
 .lb img{max-width:92vw;max-height:88vh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6);transform:scale(.94);transition:transform .25s}
 .lb.on img{transform:scale(1)}
