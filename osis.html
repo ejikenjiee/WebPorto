@@ -32,7 +32,13 @@ main{max-width:1000px;margin:0 auto;padding:0 24px 48px}
 .split .text p{font-size:15.5px;color:var(--mut);margin-bottom:12px}
 .split.flip .photo{order:2}
 @media(max-width:720px){.split{grid-template-columns:1fr}.split .photo{order:-1!important}}
-@media(prefers-reduced-motion:reduce){.hero .pfp,.hero h1,.hero p,.split{opacity:1;transform:none;transition:none}.split .photo img{transition:none}}
+h2.sec{margin:48px 0 24px;font-size:26px;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+h2.sec.in{opacity:1;transform:none}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-bottom:48px}
+.gallery .g{border-radius:var(--rad);overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 26px rgba(0,0,0,.3);aspect-ratio:4/3;background:var(--paper);opacity:0;transform:translateY(20px);transition:opacity .5s,transform .5s}
+.gallery .g.in{opacity:1;transform:none}
+.gallery .g img{width:100%;height:100%;object-fit:cover;transition:transform .5s;cursor:zoom-in}
+.gallery .g:hover img{transform:scale(1.05)}
 .timeline{list-style:none;border-left:2px solid var(--line);margin-left:10px}
 .timeline li{position:relative;padding:0 0 24px 28px;opacity:0;transform:translateX(-14px);transition:opacity .5s,transform .5s}
 .timeline li.in{opacity:1;transform:none}
@@ -40,10 +46,14 @@ main{max-width:1000px;margin:0 auto;padding:0 24px 48px}
 .timeline .t{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--terra)}
 .timeline h3{font-size:17px;margin:2px 0}
 .timeline p{font-size:14.5px;color:var(--mut)}
-h2.sec{margin:48px 0 24px;font-size:26px;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
-h2.sec.in{opacity:1;transform:none}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:14px;text-align:center}
 footer a{color:var(--terra)}
+.lb{position:fixed;inset:0;z-index:100;display:flex;align-items:center;justify-content:center;background:rgba(15,12,8,.93);opacity:0;pointer-events:none;transition:opacity .25s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-width:92vw;max-height:88vh;border-radius:12px;box-shadow:0 20px 60px rgba(0,0,0,.6);transform:scale(.94);transition:transform .25s}
+.lb.on img{transform:scale(1)}
+.lb .x{position:absolute;top:16px;right:20px;background:none;border:0;color:#f3ede2;font-size:34px;line-height:1;cursor:pointer;padding:8px}
+@media(prefers-reduced-motion:reduce){.hero .pfp,.hero h1,.hero p,.split,.gallery .g,.timeline li,h2.sec{opacity:1;transform:none;transition:none}.split .photo img,.gallery .g img{transition:none}}
 </style>
 </head>
 <body>
@@ -73,12 +83,11 @@ footer a{color:var(--terra)}
 <p>Setiap wajah di foto ini adalah bagian dari cerita yang sama: tentang percaya, bergerak, dan merawat rumah bersama.</p>
 </div>
 </div>
-<div class="split">
-<div class="photo"><img src="assets/osis/foto-angkatan2.webp" alt="Foto angkatan periode 2" loading="lazy"></div>
-<div class="text">
-<h2>Bersama Angkatan</h2>
-<p>Organisasi bukan tentang satu orang &mdash; tapi tentang keluarga besar yang saling menjaga. Foto angkatan ini menyimpan tawa, lelah, dan kebanggaan yang sama.</p>
-</div>
+<h2 class="sec">Galeri OSIS</h2>
+<div class="gallery">
+<div class="g"><img src="assets/osis/foto-paslon1.webp" alt="Foto paslon OSIS periode 1" loading="lazy"></div>
+<div class="g"><img src="assets/osis/foto-paslon2.webp" alt="Foto paslon OSIS periode 2" loading="lazy"></div>
+<div class="g"><img src="assets/osis/foto-angkatan2.webp" alt="Foto angkatan periode 2" loading="lazy"></div>
 </div>
 <h2 class="sec">Jejak di OSIS</h2>
 <ul class="timeline">
@@ -89,7 +98,8 @@ footer a{color:var(--terra)}
 <footer>&copy; 2026 Kenzie Ademar Misba &middot; <a href="index.html">Kembali ke portofolio</a></footer>
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15});
-document.querySelectorAll(".hero,.split,h2.sec,.timeline li").forEach(el=>io.observe(el));
+document.querySelectorAll(".hero,.split,h2.sec,.timeline li,.gallery .g").forEach((el,i)=>{el.style.transitionDelay=(i%4)*60+"ms";io.observe(el)});
+(function(){const lb=document.createElement("div");lb.className="lb";lb.innerHTML='<button class="x" aria-label="Tutup">&times;</button><img alt="">';document.body.appendChild(lb);const img=lb.querySelector("img");const open=s=>{img.src=s;lb.classList.add("on");document.body.style.overflow="hidden"};const close=()=>{lb.classList.remove("on");document.body.style.overflow=""};document.querySelectorAll(".gallery .g img,.split .photo img").forEach(i=>i.addEventListener("click",()=>open(i.src)));lb.addEventListener("click",e=>{if(e.target===lb||e.target.classList.contains("x"))close()});addEventListener("keydown",e=>{if(e.key==="Escape")close()})})();
 </script>
 </body>
 </html>
