@@ -7,24 +7,31 @@
 <style>
 :root{--cream:#17140f;--paper:#211d16;--ink:#f3ede2;--mut:#a89e8d;--terra:#e08563;--amber:#e3aa5e;--teal:#4fb8ae;--line:#342e24;--rad:18px}
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:radial-gradient(1100px 520px at 85% -10%,#241f16 0%,var(--cream) 55%) var(--cream);color:var(--ink);font:16px/1.7 Georgia,"Times New Roman",serif;min-height:100vh;display:flex;flex-direction:column}
-nav{background:rgba(23,20,15,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+body{background:var(--cream);color:var(--ink);font:16px/1.7 Georgia,"Times New Roman",serif;min-height:100vh}
+nav{background:rgba(23,20,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
 nav .wrap{max-width:1000px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:62px}
 .logo{font-size:19px;font-weight:600}
 .logo span{color:var(--terra)}
 .back{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--mut);text-decoration:none;font-size:14px}
 .back:hover{color:var(--terra)}
-main{flex:1;max-width:1000px;margin:0 auto;padding:48px 24px}
-.hero{text-align:center;margin-bottom:48px}
-.hero h1{font-size:clamp(28px,5vw,42px);margin-bottom:8px}
+main{max-width:1000px;margin:0 auto;padding:0 24px 48px}
+.hero{position:relative;margin:0 -24px 48px;padding:64px 24px;text-align:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:brightness(.35) saturate(.8)}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(23,20,15,.3),rgba(23,20,15,.85))}
+.hero .content{position:relative;z-index:1}
+.hero .pfp{width:96px;height:96px;border-radius:50%;border:3px solid var(--paper);box-shadow:0 8px 24px rgba(0,0,0,.5);margin-bottom:16px;object-fit:cover}
+.hero h1{font-size:clamp(28px,5vw,42px);margin-bottom:8px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
 .hero h1 em{font-style:italic;color:var(--terra)}
-.hero p{color:var(--mut);font-size:17px;max-width:60ch;margin:0 auto}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-bottom:40px}
-.split img{width:100%;border-radius:var(--rad);border:1px solid var(--line);box-shadow:0 12px 32px rgba(0,0,0,.3)}
-.split .text{font-size:16px;color:var(--mut)}
+.hero p{color:#d8d0c2;font-size:17px;max-width:60ch;margin:0 auto;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;margin-bottom:48px;border-radius:var(--rad);overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.split .photo{position:relative;min-height:340px;background-size:cover;background-position:center}
+.split .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(33,29,22,.15),rgba(33,29,22,.55))}
+.split .text{padding:36px;display:flex;flex-direction:column;justify-content:center}
 .split .text h2{font-size:24px;color:var(--ink);margin-bottom:12px}
-.split .text p{margin-bottom:12px}
-@media(max-width:720px){.split{grid-template-columns:1fr}.split img{order:-1}}
+.split .text p{font-size:15.5px;color:var(--mut);margin-bottom:12px}
+.split.flip .photo{order:2}
+.split.flip .text{order:1}
+@media(max-width:720px){.split{grid-template-columns:1fr}.split .photo{min-height:260px;order:-1!important}.split.flip .photo{order:-1!important}}
 .timeline{list-style:none;border-left:2px solid var(--line);margin-left:10px}
 .timeline li{position:relative;padding:0 0 24px 28px}
 .timeline li:last-child{padding-bottom:0}
@@ -32,7 +39,9 @@ main{flex:1;max-width:1000px;margin:0 auto;padding:48px 24px}
 .timeline .t{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--terra)}
 .timeline h3{font-size:17px;margin:2px 0}
 .timeline p{font-size:14.5px;color:var(--mut)}
+h2.sec{margin:48px 0 24px;font-size:26px}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:14px;text-align:center}
+footer a{color:var(--terra)}
 </style>
 </head>
 <body>
@@ -42,30 +51,42 @@ footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-siz
 </div></nav>
 <main>
 <div class="hero">
+<div class="bg" style="background-image:url('assets/osis/periode1.webp')"></div>
+<div class="content">
+<img class="pfp" src="assets/osis-pfp.webp" alt="Logo OSIS SMAN 7 Jakarta">
 <h1>OSIS <em>SMAN 7 Jakarta</em></h1>
 <p>Dua periode memimpin organisasi kesiswaan &mdash; dari Wakil Ketua 1 hingga Wakil Ketua 2.</p>
 </div>
+</div>
 <div class="split">
+<div class="photo" style="background-image:url('assets/osis/foto-paslon1.webp')" role="img" aria-label="Foto paslon OSIS periode 1"></div>
 <div class="text">
 <h2>Perjalanan di OSIS</h2>
 <p>Masuk OSIS SMAN 7 Jakarta bukan sekadar organisasi &mdash; ini ruang tumbuh. Dari Wakil Ketua 1 (Okt 2025 &ndash; Nov 2026) hingga kini kembali sebagai Wakil Ketua 2 (Nov 2026 &ndash; sekarang), setiap peran mengajarkan cara merangkul program, menyatukan tim, dan memastikan kegiatan sekolah berjalan dengan bermakna.</p>
 <p>Di OSIS, kepemimpinan bukan soal jabatan, tapi soal kehadiran &mdash; ada untuk semua, mendengarkan sebelum memimpin, dan bekerja sampai hasilnya terasa.</p>
 </div>
-<img src="assets/osis/periode1.webp" alt="OSIS SMAN 7 periode 1" loading="lazy">
 </div>
-<div class="split">
-<img src="assets/osis/foto-paslon1.webp" alt="Foto paslon OSIS periode 1" loading="lazy">
+<div class="split flip">
+<div class="photo" style="background-image:url('assets/osis/foto-paslon2.webp')" role="img" aria-label="Foto paslon OSIS periode 2"></div>
 <div class="text">
 <h2>Paslon &amp; Kaderisasi</h2>
 <p>Menjadi bagian dari paslon adalah perjalanan panjang &mdash; menyusun visi bersama, bergerak dari lapangan ke lapangan, dan akhirnya memikul amanah bersama. Kaderisasi bukan sekadar regenerasi, tapi merawat nyala api organisasi agar tidak pernah padam.</p>
+<p>Setiap wajah di foto ini adalah bagian dari cerita yang sama: tentang percaya, bergerak, dan merawat rumah bersama.</p>
 </div>
 </div>
-<h2 style="margin:48px 0 24px;font-size:26px">Jejak di OSIS</h2>
+<div class="split">
+<div class="photo" style="background-image:url('assets/osis/foto-angkatan2.webp')" role="img" aria-label="Foto angkatan periode 2"></div>
+<div class="text">
+<h2>Bersama Angkatan</h2>
+<p>Organisasi bukan tentang satu orang &mdash; tapi tentang keluarga besar yang saling menjaga. Foto angkatan ini menyimpan tawa, lelah, dan kebanggaan yang sama.</p>
+</div>
+</div>
+<h2 class="sec">Jejak di OSIS</h2>
 <ul class="timeline">
 <li><span class="t">Okt 2025 &ndash; Nov 2026</span><h3>Wakil Ketua 1</h3><p>Bersama ketua memikul program kesiswaan, merajut langkah tim, dan memastikan setiap kegiatan sekolah tumbuh dengan baik.</p></li>
 <li><span class="t">Nov 2026 &ndash; sekarang</span><h3>Wakil Ketua 2</h3><p>Kembali menemani langkah ketua, merawat program, dan menjaga kegiatan sekolah tetap bermakna.</p></li>
 </ul>
 </main>
-<footer>&copy; 2026 Kenzie Ademar Misba &middot; <a href="index.html" style="color:var(--terra)">Kembali ke portofolio</a></footer>
+<footer>&copy; 2026 Kenzie Ademar Misba &middot; <a href="index.html">Kembali ke portofolio</a></footer>
 </body>
 </html>
